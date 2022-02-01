@@ -3,4 +3,4 @@ From [here](https://github.com/YoonChi/6720-artificial-intelligence), you would 
 
 <br> To **edit**, click the [Edit this file](https://github.com/YoonChi/6720-artificial-intelligence/blob/main/Edit%20in%20Github.JPG) icon.</br>
 
-<br> To **save** "Ideas", scroll down until you see "Commit changes". It is best practices to add an optional description (of the changes you made) before you click "Commit changes" green button.</br>
+<br> To **save** "Ideas", scroll down until you see [commit changes](https://github.com/YoonChi/6720-artificial-intelligence/blob/main/Commit%20Changes.JPG). It is best practices to add an optional description (of the changes you made) before you click "Commit changes" green button (but not required).</br>
